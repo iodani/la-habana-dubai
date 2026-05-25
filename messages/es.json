@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "menu": "Nuestro Menú",
+    "foods": "Platos",
+    "about": "Sobre nosotros",
+    "contact": "Contacto",
+    "login": "Iniciar sesión"
+  },
+  "hero": {
+    "headline": "Desea",
+    "highlight": "Comida",
+    "headlineEnd": "para su Gusto",
+    "description": "La comida es lo que comemos para mantenernos vivos y saludables. Viene en muchas formas y sabores diferentes, desde frutas y vegetales hasta carnes y granos.",
+    "cta": "Ordenar Ahora",
+    "delivery": "Entrega en 30 min",
+    "location": "Ubicación en destino",
+    "reviewer": {
+      "name": "Ali Ahmad",
+      "rating": "4.5",
+      "likes": "1k Likes"
+    }
+  },
+  "features": {
+    "title": "Nuestras Características",
+    "items": {
+      "quality": {
+        "title": "Comida de Calidad",
+        "description": "Ingredientes frescos y recetas auténticas cubanas preparadas con amor y tradición.",
+        "learnMore": "Saber Más"
+      },
+      "delivery": {
+        "title": "Entrega Rápida",
+        "description": "Llevamos los sabores de La Habana hasta tu puerta en tiempo récord.",
+        "learnMore": "Saber Más"
+      },
+      "cash": {
+        "title": "Pago en Efectivo",
+        "description": "Aceptamos efectivo y múltiples métodos de pago para tu comodidad.",
+        "learnMore": "Saber Más"
+      },
+      "checkout": {
+        "title": "Fácil de Ordenar",
+        "description": "Proceso de pedido simple y rápido vía WhatsApp o redes sociales.",
+        "learnMore": "Saber Más"
+      }
+    }
+  },
+  "whyUs": {
+    "title": "¿Por qué la gente nos elige?",
+    "items": {
+      "convenient": {
+        "title": "Conveniente y Confiable",
+        "description": "Ya sea que coma aquí, lleve o pida entrega, nuestro servicio es conveniente, rápido y confiable."
+      },
+      "variety": {
+        "title": "Variedad de Opciones",
+        "description": "Desde platos contundentes hasta bocados ligeros, ofrecemos una amplia gama de opciones cubanas."
+      },
+      "authentic": {
+        "title": "Sabor Cubano Auténtico",
+        "description": "Nuestros platos se preparan con recetas cubanas tradicionales, trayendo los sabores de La Habana a tu mesa."
+      }
+    }
+  },
+  "bestSeller": {
+    "title": "Nuestros Platos Más Vendidos",
+    "subtitle": "Nuestros platos frescos son una opción ligera y refrescante. Incluyen una mezcla de ingredientes crujientes.",
+    "badge": "Nuevo",
+    "buyNow": "Comprar Ahora",
+    "currency": "$"
+  },
+  "feedback": {
+    "title": "Opiniones de",
+    "titleHighlight": "Clientes",
+    "testimonials": [
+      {
+        "id": "1",
+        "name": "Tayyab Sohail",
+        "role": "Diseñador UX/UI",
+        "comment": "Recientemente cené en su restaurante y quería compartir mi experiencia. La comida estaba absolutamente deliciosa, y quedé impresionado por la frescura de los ingredientes. Cada plato estaba lleno de sabor, y las porciones eran perfectas. El servicio fue rápido y eficiente, y el personal fue increíblemente amable."
+      }
+    ]
+  },
+  "newsletter": {
+    "title": "Únete a Nuestro",
+    "titleHighlight": "Boletín",
+    "subtitle": "Sé el primero en conocer nuestras últimas novedades, ofertas exclusivas y más.",
+    "placeholder": "Ingresa tu correo electrónico",
+    "cta": "Suscribirse"
+  },
+  "footer": {
+    "columns": {
+      "menu": {
+        "title": "Menú",
+        "links": {
+          "mainCourses": "Platos Principales",
+          "appetizers": "Entradas",
+          "desserts": "Postres",
+          "drinks": "Bebidas",
+          "specials": "Especiales del Día"
+        }
+      },
+      "events": {
+        "title": "Eventos",
+        "links": {
+          "catering": "Catering",
+          "weddings": "Bodas",
+          "corporate": "Eventos Corporativos",
+          "private": "Fiestas Privadas",
+          "quote": "Solicitar Cotización"
+        }
+      },
+      "contact": {
+        "title": "Contacto",
+        "links": {
+          "whatsapp": "WhatsApp",
+          "instagram": "Instagram",
+          "facebook": "Facebook",
+          "tiktok": "TikTok",
+          "location": "Encuéntranos"
+        }
+      },
+      "info": {
+        "title": "Información",
+        "links": {
+          "about": "Sobre Nosotros",
+          "story": "Nuestra Historia",
+          "team": "Nuestro Equipo",
+          "careers": "Trabaja con Nosotros",
+          "press": "Prensa"
+        }
+      },
+      "legal": {
+        "title": "Legal",
+        "links": {
+          "privacy": "Política de Privacidad",
+          "terms": "Términos de Servicio",
+          "cookies": "Política de Cookies"
+        }
+      }
+    },
+    "bottom": {
+      "language": "Español",
+      "privacy": "Privacidad",
+      "legal": "Legal",
+      "copyright": "© 2025 La Habana Dubai. Todos los derechos reservados."
+    }
+  },
+  "common": {
+    "orderNow": "Ordenar Ahora",
+    "bookEvent": "Reservar Evento",
+    "contactUs": "Contáctanos",
+    "learnMore": "Saber Más",
+    "viewMenu": "Ver Menú Completo"
+  }
+}

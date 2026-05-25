@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Our Menu",
+    "foods": "Foods",
+    "about": "About us",
+    "contact": "Contact us",
+    "login": "Login"
+  },
+  "hero": {
+    "headline": "Desire",
+    "highlight": "Food",
+    "headlineEnd": "for Your Taste",
+    "description": "Food is what we eat to stay alive and healthy. It comes in many different forms and flavors, from fruits and vegetables to meats and grains.",
+    "cta": "Order Now",
+    "delivery": "Delivery in 30 min",
+    "location": "Location at destination",
+    "reviewer": {
+      "name": "Ali Ahmad",
+      "rating": "4.5",
+      "likes": "1k Likes"
+    }
+  },
+  "features": {
+    "title": "Our Features",
+    "items": {
+      "quality": {
+        "title": "Quality Food",
+        "description": "Contrary to popular belief, Lorem Ipsum is not simply random text.",
+        "learnMore": "Learn More"
+      },
+      "delivery": {
+        "title": "Fast Delivery",
+        "description": "Contrary to popular belief, Lorem Ipsum is not simply random text.",
+        "learnMore": "Learn More"
+      },
+      "cash": {
+        "title": "Cash by Hand",
+        "description": "Contrary to popular belief, Lorem Ipsum is not simply random text.",
+        "learnMore": "Learn More"
+      },
+      "checkout": {
+        "title": "Check Out",
+        "description": "Contrary to popular belief, Lorem Ipsum is not simply random text.",
+        "learnMore": "Learn More"
+      }
+    }
+  },
+  "whyUs": {
+    "title": "Why People Choose us?",
+    "items": {
+      "convenient": {
+        "title": "Convenient and Reliable",
+        "description": "Whether you dine in, take out, or order delivery, our service is convenient, fast, and reliable, making mealtime hassle-free."
+      },
+      "variety": {
+        "title": "Variety of Options",
+        "description": "From hearty meals to light snacks, we offer a wide range of options to suit every taste and craving."
+      },
+      "authentic": {
+        "title": "Authentic Cuban Flavor",
+        "description": "Our dishes are prepared with traditional Cuban recipes, bringing the vibrant flavors of Havana straight to your table."
+      }
+    }
+  },
+  "bestSeller": {
+    "title": "Our best Seller Dishes",
+    "subtitle": "Our fresh dishes are a light and refreshing option. It features a mix of crisp ingredients tossed in your choice of dressing.",
+    "badge": "Now",
+    "buyNow": "Buy Now",
+    "currency": "$"
+  },
+  "feedback": {
+    "title": "Customer",
+    "titleHighlight": "Feedback",
+    "testimonials": [
+      {
+        "id": "1",
+        "name": "Tayyab Sohail",
+        "role": "UX/UI Designer",
+        "comment": "I recently dined at your restaurant and wanted to share my experience. The food was absolutely delicious, and I was impressed by the freshness of the ingredients. Each dish was bursting with flavor, and the portion sizes were perfect. The service was quick and efficient, and the staff was incredibly friendly and welcoming."
+      }
+    ]
+  },
+  "newsletter": {
+    "title": "Join Our",
+    "titleHighlight": "Newsletter",
+    "subtitle": "Be the first to know about our latest updates, exclusive offers, and more.",
+    "placeholder": "Enter your email address",
+    "cta": "Subscribe"
+  },
+  "footer": {
+    "columns": {
+      "menu": {
+        "title": "Menu",
+        "links": {
+          "mainCourses": "Main Courses",
+          "appetizers": "Appetizers",
+          "desserts": "Desserts",
+          "drinks": "Drinks",
+          "specials": "Daily Specials"
+        }
+      },
+      "events": {
+        "title": "Events",
+        "links": {
+          "catering": "Catering",
+          "weddings": "Weddings",
+          "corporate": "Corporate Events",
+          "private": "Private Parties",
+          "quote": "Request a Quote"
+        }
+      },
+      "contact": {
+        "title": "Contact",
+        "links": {
+          "whatsapp": "WhatsApp",
+          "instagram": "Instagram",
+          "facebook": "Facebook",
+          "tiktok": "TikTok",
+          "location": "Find Us"
+        }
+      },
+      "info": {
+        "title": "Information",
+        "links": {
+          "about": "About Us",
+          "story": "Our Story",
+          "team": "Our Team",
+          "careers": "Careers",
+          "press": "Press"
+        }
+      },
+      "legal": {
+        "title": "Legal",
+        "links": {
+          "privacy": "Privacy Policy",
+          "terms": "Terms of Service",
+          "cookies": "Cookie Policy"
+        }
+      }
+    },
+    "bottom": {
+      "language": "English",
+      "privacy": "Privacy",
+      "legal": "Legal",
+      "copyright": "© 2025 La Habana Dubai. All Rights Reserved."
+    }
+  },
+  "common": {
+    "orderNow": "Order Now",
+    "bookEvent": "Book an Event",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn More",
+    "viewMenu": "View Full Menu"
+  }
+}
