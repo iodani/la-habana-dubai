@@ -2,6 +2,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { FeaturesSection } from "@/components/sections/FeaturesSection";
 import { WhyChooseUsSection } from "@/components/sections/WhyChooseUsSection";
+import { BestSellerSection } from "@/components/sections/BestSellerSection";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
         <HeroSection />
         <FeaturesSection />
         <WhyChooseUsSection />
+        <BestSellerSection />
       </main>
     </>
   );
