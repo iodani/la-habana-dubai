@@ -1,3 +1,5 @@
+"use client";
+
 import { useTranslations } from "next-intl";
 import { Star } from "lucide-react";
 import { getWhatsAppUrl, WHATSAPP_MESSAGE_ORDER } from "@/lib/constants";

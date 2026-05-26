@@ -1,3 +1,5 @@
+"use client";
+
 import { useTranslations } from "next-intl";
 
 // Íconos extraídos directamente del Figma — node 1:359

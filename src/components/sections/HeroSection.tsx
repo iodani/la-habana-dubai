@@ -1,3 +1,5 @@
+"use client";
+
 import { useTranslations } from "next-intl";
 import { MapPin, Rocket, Star, Heart } from "lucide-react";
 import Image from "next/image";

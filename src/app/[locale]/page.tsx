@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { FeaturesSection } from "@/components/sections/FeaturesSection";
 import { WhyChooseUsSection } from "@/components/sections/WhyChooseUsSection";
@@ -16,6 +17,7 @@ export default function Home() {
         <BestSellerSection />
         <FeedbackSection />
       </main>
+      <Footer />
     </>
   );
 }
